@@ -3,12 +3,12 @@
 I tought this deserved a complete page because of the issues that I had to implement it, hopefully this can benefit someone new to the component as me.
 
 ## Installation
-The official [BottomBar] (https://github.com/roughike/BottomBar) repository is under maintenance at github by roughike. The link lists all the features and information to get started.
+The official [BottomBar](https://github.com/roughike/BottomBar) repository is under maintenance at github by roughike. The link lists all the features and information to get started.
 
 __Easiest__ way to install:
 1. Go to your Apps's Graddle Scripts 
 2. Go into build.gradle (Module:App)
-3. Under dependencies add: compile 'com.roughike:bottom-bar:2.2.0'
+3. Under dependencies add: `compile 'com.roughike:bottom-bar:2.2.0'`
 4. Build Graddle 
 
 ## Implementation Design
@@ -19,10 +19,13 @@ Due to my project being at the end of the development stage I could't manage to 
 To make that work add the following to your activity:
 1. Implement View.OnClickListener
 2. Find your BottomBar Tabs by Id and add a click listener as follows:
+```java
     findViewById(R.id.tab_readRecords).setOnClickListener(this);
     findViewById(R.id.tab_startRecording).setOnClickListener(this);
     findViewById(R.id.tab_deleteFile).setOnClickListener(this);
+```
 3. Override OnClick methods and place your "button's" content inside the switch case.
+```java
     @Override
     public void onClick(View v) {
         Class clazz = null;
@@ -46,4 +49,5 @@ To make that work add the following to your activity:
                 break;
         }
     }
+```
 4. Enjoy your new 'ButtonBar'
