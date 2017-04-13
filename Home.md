@@ -1,17 +1,23 @@
 __Welcome to the DrivingSensorData wiki!__
-_This wiki contains information on how to set up the developer environment, clone for source, and install the APK._
+_This wiki contains information on how to set up the developer environment, clone from source, and install the APK._
 
-# Part 1: Setting up the Environment
+# Set up application from source
+This is for developers that would like to get in depth about how the application works from the inside out or who want to add/remove/modify features. Users might want to download the unsigned _(for now)_. APK instead [Link to APK]
 
-## Download Android Studio and SDK Tools
-Android Studio (Include Link)
-Android SDK Tools (Include Link)
-Android Emulator (Include Link)
+## Part 1: Setting up the Environment
+Before starting make sure you have Android Studio, and SDK Tools installed. Also you will need an emulator or an Android device with version 6.0 (Marshmallow) installed. Android Studio comes with an emulator pre-installed. 
 
- 
-# Part 2: Clone from source
+### Download Android Studio, SDK Tools, and Emulator
 
-## Clone from source
+You will need (3)three things:
+1. Install Android Studio (Include Link)
+2. Install Android SDK Tools (Include Link)
+3. Android Emulator (from Android Studio or third party) or Android Device (6.0 and up).
+
+## Part 2: Clone from source
+Will create a new project in Android Studio that you can compile and test in your device or emulator.
+
+### Clone from source
 Download and set up google play services in Android Studio. You must edit build.graddle to add the dependency and be sure you update the version number each time Google Play services is updated. __Add Photo__
 
 ## Download as zip
