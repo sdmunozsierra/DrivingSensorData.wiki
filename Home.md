@@ -9,15 +9,21 @@ Before starting make sure you have Android Studio, and SDK Tools installed. Also
 
 ### Download Android Studio, SDK Tools, and Emulator
 
-You will need (3)three things:
+You will need three (3) things:
 1. Install Android Studio (Include Link)
 2. Install Android SDK Tools (Include Link)
 3. Android Emulator (from Android Studio or third party) or Android Device (6.0 and up).
 
 ## Part 2: Clone from source
-Will create a new project in Android Studio that you can compile and test in your device or emulator.
+In this part we will create a new project in Android Studio that you can compile and test in your own device or emulator.
 
-### Clone from source
+### Set new Project at Android Studio 
+
+1. Open Android Studio
+2. Go to File > New > Project from Version control
+* If you are using Windows OS you need to download [git](https://git-for-windows.github.io/)
+3. 
+
 Download and set up google play services in Android Studio. You must edit build.graddle to add the dependency and be sure you update the version number each time Google Play services is updated. __Add Photo__
 
 ## Download as zip
