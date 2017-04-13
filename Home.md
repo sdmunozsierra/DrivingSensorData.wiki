@@ -9,10 +9,11 @@ Before starting make sure you have Android Studio, and SDK Tools installed. Also
 
 ### Download Android Studio, SDK Tools, and Emulator
 
-You will need three (3) things:
-1. Install Android Studio (Include Link)
-2. Install Android SDK Tools (Include Link)
-3. Android Emulator (from Android Studio or third party) or Android Device (6.0 and up).
+You will need three (4) things:
+1. Download and Install [Android Studio](https://developer.android.com/studio/index.html)
+2. Install Android SDK Tools (You can get the Android Studio and SDK tools bundle from the link above)
+3. Android Emulator (from Android Studio or third party) or Android Device (6.0 and up)
+4. Git for your OS. Windows [here](https://git-scm.com/download/win)
 
 ## Part 2: Clone from source
 In this part we will create a new project in Android Studio that you can compile and test in your own device or emulator.
@@ -26,7 +27,17 @@ In this part we will create a new project in Android Studio that you can compile
 
 Download and set up google play services in Android Studio. You must edit build.graddle to add the dependency and be sure you update the version number each time Google Play services is updated. __Add Photo__
 
-## Download as zip
+
+## Create APK from Android Studio
+We will now build our own signed or unsigned version of the source code.
+
+1. In Android Studio go to __finish this part__
+
+
+# Download APK
+If you would like to quickly the application in your device with Android Marshmallow (6.0) and up you can grab the  _unsigned_ .APK from [here](Download link).
+
+Use either ADB, and SD card or download direclty to the phone to install. 
 
 # Part 3: Testing
 
@@ -34,8 +45,6 @@ Download and set up google play services in Android Studio. You must edit build.
 Download the latest Android x86 Image with Google API (Else won't work)
 
 ## Test in APK
-
-### Create APK archive
 
 ### Download to phone
 
