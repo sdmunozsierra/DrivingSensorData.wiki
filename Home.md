@@ -9,11 +9,13 @@ Before starting make sure you have Android Studio, and SDK Tools installed. Also
 
 ### Download Android Studio, SDK Tools, and Emulator
 
-You will need three (4) things:
+You will need four (4) things:
 1. Download and Install [Android Studio](https://developer.android.com/studio/index.html)
 2. Install Android SDK Tools (You can get the Android Studio and SDK tools bundle from the link above)
 3. Android Emulator (from Android Studio or third party) or Android Device (6.0 and up)
-4. Git for your OS. Windows [here](https://git-scm.com/download/win)
+4. Git for your OS:
+     * Windows [here](https://git-scm.com/download/win)
+     * Arch Linux via pacman: `sudo pacman -Sy git`
 
 ## Part 2: Clone from source
 In this part we will create a new project in Android Studio that you can compile and test in your own device or emulator.
